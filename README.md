@@ -1,107 +1,153 @@
-![68747470733a2f2f7265732e636c6f7564696e6172792e636f6d2f7375706572666f6c696f2f696d6167652f75706c6f61642f76313632303638393937392f363837343734373037333361326632663639326537303639366536393664363732653633366636643266366637323639363736393665363136](https://user-images.githubusercontent.com/58959408/232639433-cb0aea21-66f0-4508-a771-85e2089c5a87.gif)
+# 👋 Hi, I'm Sujal Patil
 
-<!--Line-->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1200">
+### 🛡️ Aspiring SOC L1 Analyst | Cybersecurity Enthusiast | Python Developer
 
+\<p align="center">
+&#x20; \<img src="[https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)" width="100%">
+\</p>
 
-## 💫 About Me:
-## I am Sujal Patil<br><br>
-### 🔭 Currently Working On<br>
-- Developing a personal website to showcase my skills and projects.<br><br>
-### 👯 Looking to Collaborate On<br>
-- Open source projects related to web development or Python scripting.<br><br>
-### 🤝 Need Help With<br>
-- Implementing advanced CSS animations and transitions.<br><br>
-### 🌱 Currently Learning<br>
-- Advanced JavaScript concepts and frameworks like React.js.<br><br>
-### 💬 Ask Me About<br>
-- Tips for learning programming languages effectively.<br>
-- Advice on starting a career in web development.<br><br>
-### ⚡ Fun Fact<br>
-- I enjoy experimenting with different programming languages to create unique projects, from simple utilities to interactive web applications.
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=Aspiring+SOC+L1+Analyst;Cybersecurity+Enthusiast;Learning+Blue+Team+Operations;Python+%26+Linux+Learner;Building+Practical+Security+Projects](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=00F5FF\&center=true\&vCenter=true\&width=650\&lines=Aspiring+SOC+L1+Analyst;Cybersecurity+Enthusiast;Learning+Blue+Team+Operations;Python+%26+Linux+Learner;Building+Practical+Security+Projects)" />
+\</p>
 
-<!--Line-->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1200">
+---
 
-## 🌐 Socials:
-<p>
-    <a href="https://instagram.com/sujalpatil3799">
-        <img src="https://skillicons.dev/icons?i=instagram" align="center">
-    </a>
-</p>
-<!--Line-->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1200">
+## 👨‍💻 About Me
 
-# 💻 Tech Stack:
-<p>
-    <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=python,cpp,html,css,c,js,git,github,vscode," align="center">
-    </a>
-</p>
-<!--Line-->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1200">
+Hello! I'm **Sujal Sardar Patil**, an aspiring cybersecurity professional passionate about protecting systems, investigating security incidents, and understanding how cyber threats work.
 
-# 📊 GitHub Stats:
-<a href="https://github.com/sujal1201">
-   <img height="155em" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sujal1201&theme=algolia"/>
-   <img height="155em" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sujal1201&theme=algolia" />
-   <img height="191em" src="https://github-readme-stats.vercel.app/api?username=sujal1201&hide_border=true&show=reviews,prs_merged,prs_merged_percentage&theme=algolia" />
-   <img height="191em" src="https://github-readme-streak-stats.herokuapp.com/?user=sujal1201&theme=algolia&hide_border=true&stroke=0000" />
-</a>
+I'm currently developing my skills in Security Operations Center (SOC) operations, Blue Team security, networking, Linux, and Python programming.
 
-<!--Line-->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1200">
+- 🔐 Interested in SOC Operations and Blue Team Security.
+- 🛡️ Learning SIEM, EDR, threat detection, and incident response.
+- 💻 Practicing Python and security automation.
+- 🐧 Exploring Linux and network security.
+- 🔍 Learning log analysis and Windows Event IDs.
+- 🚀 Building practical cybersecurity projects and home labs.
+- 🤝 Open to collaborating on cybersecurity and open-source projects.
+- 🎯 Career Goal: SOC L1 Analyst.
 
-## Achivements 🏆
+---
 
-- **Hacktoberfest 2024 & 2025**
+## 🎯 Current Learning Journey
 
-[![An image of @sujal1201's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/sujal1201)](https://holopin.io/@sujal1201)
+| Area                | Topics                                   |
+| ------------------- | ---------------------------------------- |
+| SOC Operations      | Alert Triage, Investigation, Escalation  |
+| SIEM                | Wazuh, Log Analysis, Security Monitoring |
+| Networking          | TCP/IP, DNS, HTTP/HTTPS, OSI Model       |
+| Blue Team           | Threat Detection, Incident Response      |
+| Threat Intelligence | IOC, TTP, MITRE ATT&CK                   |
+| Operating Systems   | Windows, Linux, Kali Linux               |
+| Programming         | Python, C, C++, JavaScript               |
 
-- **GSSoC Extd 2024**
-<div style='display: flex; align-items:center; gap: "10px";' align='center'><a href="https://gssoc.girlscript.tech/leaderboard">
-<img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/Postman%20White.png" width="100px" height="100px" />
-<img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/1.png" width="100px" height="100px" />
-<img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/2.png" width="100px" height="100px" />
-<img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/3.png" width="100px" height="100px" />
-<img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/4.png" width="100px" height="100px" />
-<img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/5.png" width="100px" height="100px" />
-<img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/6.png" width="105px" height="105px" /> 
-<img src="https://media.licdn.com/dms/image/v2/D5622AQG9ZuFEGj10SA/feedshare-shrink_800/feedshare-shrink_800/0/1730989004472?e=2147483647&v=beta&t=qaZbWhGkkvpYEO-Uql6BgTH1FrtYydlI4XMuoT2Gmek" width="100px" height="100px" />
+---
 
- </div>
- 
- <!--Line-->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1200">
+## 🛠️ Technical Skills & Tools
+
+### 💻 Programming Languages
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,c,cpp,java,js](https://skillicons.dev/icons?i=python,c,cpp,java,js)" />
+\</p>
+
+### 🌐 Web Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs](https://skillicons.dev/icons?i=html,css,react,nodejs)" />
+\</p>
+
+### 🔐 Cybersecurity & Networking
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=linux,bash,kalilinux,wireshark](https://skillicons.dev/icons?i=linux,bash,kalilinux,wireshark)" />
+\</p>
+
+**Currently exploring:**
+
+- Wazuh SIEM
+- Windows Event Viewer
+- MITRE ATT&CK Framework
+- Network Traffic Analysis
+- Security Monitoring
+- Incident Investigation
+
+### ⚙️ Development Tools
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,mysql,postgresql](https://skillicons.dev/icons?i=git,github,vscode,mysql,postgresql)" /> \</p>
+
+---
+
+## 🚀 Featured Projects
+
+I'm working towards building practical projects that demonstrate my technical and cybersecurity knowledge.
+
+| Project               | Description                                                     |
+| --------------------- | --------------------------------------------------------------- |
+| 🔐 SOC Home Lab       | Learning security monitoring and log investigation using Wazuh. |
+| 🐍 Python Projects    | Developing Python applications and automation scripts.          |
+| 🌐 Personal Portfolio | Showcasing my skills, projects, and learning journey.           |
+| 📊 Log Analysis       | Exploring Windows and Linux security logs.                      |
+| 🌍 Web Development    | Building web applications using modern technologies.            |
+
+> More projects and detailed documentation will be added as they are completed.
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sujal1201&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sujal1201\&theme=tokyonight)" width="98%" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=sujal1201&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=sujal1201\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="180" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sujal1201&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sujal1201\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=sujal1201&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=sujal1201\&theme=tokyonight\&hide_border=true)" width="98%" /> \</p>
+
+---
+
+## 🏆 Achievements & Contributions
+
+- 🏅 Hacktoberfest 2024
+- 🏅 Hacktoberfest 2025
+- 🏅 GirlScript Summer of Code Extended 2024
+
+\<p align="center">   \<a href="[https://holopin.io/@sujal1201](https://holopin.io/@sujal1201)">     \<img src="[https://holopin.me/sujal1201](https://holopin.me/sujal1201)" alt="Holopin Badges" />   \</a> \</p>
+
+---
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=sujal1201&theme=discord&no-frame=false&no-bg=false&margin-w=4)
 
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=sujal1201&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=sujal1201\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" width="100%" />
+\</p>
 
- <!--Line-->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1200">
+---
 
-<img align="right" src="https://github.com/SankshipthShetty/SankshipthShetty/assets/99337968/2bd05422-3a3b-4d7c-94a1-7cdb584c09d7" alt="Profile Image" width="300"/>
+## 📈 Contribution Activity
 
-<!--Line-->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1200">
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=sujal1201&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=sujal1201\&theme=tokyo-night\&hide_border=true)" width="100%" />
+\</p>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sujal1201&theme=synthwave-84&true&hide_border=true" />
-</div>
+---
 
-<!--Line-->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1200">
+## 🌐 Connect With Me
 
-<h3 class="heading-element" dir="auto">✍️ Random Quote</h3><a id="user-content-️-random-dev-quote" class="anchor" aria-label="Permalink: ✍️ Random Quote" href="#️-random-dev-quote"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<div align="center">
-   <img src="https://github.com/user-attachments/assets/8901f0dd-1e1a-40b2-b38f-106e66d124b3" style="max-width: 100%>
-</div>
+\<p align="center">   \<a href="[https://www.linkedin.com/in/sujal-patil-8b3863427](https://www.linkedin.com/in/sujal-patil-8b3863427)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="45" />   \</a>   \&nbsp;   \<a href="[https://github.com/Sujal1201](https://github.com/Sujal1201)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="45" />   \</a>   \&nbsp;   \<a href="[https://instagram.com/sujalpatil3799](https://instagram.com/sujalpatil3799)">     \<img src="[https://skillicons.dev/icons?i=instagram](https://skillicons.dev/icons?i=instagram)" width="45" />   \</a>   \&nbsp;   \<a href="[http://sujalpatil.vercel.app](http://sujalpatil.vercel.app)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-00F5FF?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-00F5FF?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a> \</p>
 
-<!--Line-->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" Width="400px" Height="400px">
+---
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 💡 My Philosophy
 
-[![](https://visitcount.itsvg.in/api?id=sujal1201&icon=0&color=0)](https://visitcount.itsvg.in)
+> "The goal is not just to detect threats, but to understand them, investigate them, and prevent them."
 
+\<p align="center">
+&#x20; \<b>🔐 Learn | Build | Investigate | Improve 🔐\</b>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=120\&section=footer)" width="100%" />
+\</p>
+
+\<p align="center">
+&#x20; \<i>Thanks for visiting my GitHub profile! Let's learn and build together.\</i>
+\</p>
