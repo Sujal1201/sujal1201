@@ -1,19 +1,11 @@
 <h1 align="center">Hi, I'm Sujal Patil 👋</h1>
 
 <p align="center">
-<<<<<<< HEAD
   <b>Aspiring SOC L1 Analyst</b> · Kolhapur, Maharashtra, India
 </p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=0891B2&center=true&vCenter=true&width=600&lines=Aspiring+SOC+L1+Analyst;Learning+Blue+Team+Operations;Python+%26+Linux+Learner" alt="Aspiring SOC L1 Analyst, learning Blue Team operations, Python and Linux" />
-=======
-&#x20; <img src="[https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)" width="100%">
-</p>
-
-<p align="center">
-&#x20; <img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=Aspiring+SOC+L1+Analyst;Cybersecurity+Enthusiast;Learning+Blue+Team+Operations;Python+%26+Linux+Learner;Building+Practical+Security+Projects](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=00F5FF\&center=true\&vCenter=true\&width=650\&lines=Aspiring+SOC+L1+Analyst;Cybersecurity+Enthusiast;Learning+Blue+Team+Operations;Python+%26+Linux+Learner;Building+Practical+Security+Projects)" >
->>>>>>> 9ccb3c7fe6f15caa8f474febd75e6ea7a88ca328
 </p>
 
 <p align="center">
