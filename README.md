@@ -3,7 +3,7 @@
 ### 🛡️ Aspiring SOC L1 Analyst | Cybersecurity Enthusiast | Python Developer
 
 <p align="center">
-&#x20; \<img src="[https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)" width="100%">
+&#x20; <img src="[https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)" width="100%">
 </p>
 
 \<p align="center">
