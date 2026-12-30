@@ -6,9 +6,9 @@
 &#x20; <img src="[https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)" width="100%">
 </p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=Aspiring+SOC+L1+Analyst;Cybersecurity+Enthusiast;Learning+Blue+Team+Operations;Python+%26+Linux+Learner;Building+Practical+Security+Projects](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=00F5FF\&center=true\&vCenter=true\&width=650\&lines=Aspiring+SOC+L1+Analyst;Cybersecurity+Enthusiast;Learning+Blue+Team+Operations;Python+%26+Linux+Learner;Building+Practical+Security+Projects)" />
-\</p>
+<p align="center">
+&#x20; <img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=Aspiring+SOC+L1+Analyst;Cybersecurity+Enthusiast;Learning+Blue+Team+Operations;Python+%26+Linux+Learner;Building+Practical+Security+Projects](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=00F5FF\&center=true\&vCenter=true\&width=650\&lines=Aspiring+SOC+L1+Analyst;Cybersecurity+Enthusiast;Learning+Blue+Team+Operations;Python+%26+Linux+Learner;Building+Practical+Security+Projects)" >
+</p>
 
 ---
 
